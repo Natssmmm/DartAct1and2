@@ -1,0 +1,13 @@
+void main(){
+  print("Rectangle perimeter: ${calculatePerimeter(10, 5)}"); //Output 30
+  print("Square perimeter: ${calculatePerimeter(7, 0, isSquare: true)}"); //Output 28
+}
+
+int calculatePerimeter(int width, int height, {bool isSquare = false}){
+  if (isSquare){
+    return 4 * width;
+  }
+  else{
+    return 2 * (width + height);
+  }
+}

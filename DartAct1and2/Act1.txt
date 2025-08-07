@@ -1,0 +1,8 @@
+void main() { 
+    String name1 = "Alice!";
+    print("Welcome, $name1"); //Output Welcome, Alice!
+  
+    dynamic name = "Alice";
+    name = 25;
+    print("Welcome, $name" + "!"); //Output Welcome, 25!
+}
